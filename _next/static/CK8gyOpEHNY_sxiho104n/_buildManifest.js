@@ -9,10 +9,10 @@ self.__BUILD_MANIFEST = {
     "static/chunks/6ea7d632a46670da.js"
   ],
   "/contact": [
-    "static/chunks/9f0c606447b532cb.js"
+    "static/chunks/7e199a01169cae37.js"
   ],
   "/projects": [
-    "static/chunks/7a89cbcc5fa09058.js"
+    "static/chunks/8ba11afcb428e5b9.js"
   ],
   "/projects/[project]": [
     "static/chunks/6ea791eb43e85ccd.js"
