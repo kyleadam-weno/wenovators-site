@@ -12,7 +12,7 @@ self.__BUILD_MANIFEST = {
     "static/chunks/7e199a01169cae37.js"
   ],
   "/projects": [
-    "static/chunks/8ba11afcb428e5b9.js"
+    "static/chunks/1a25b4ee24b9e3bb.js"
   ],
   "/projects/[project]": [
     "static/chunks/6ea791eb43e85ccd.js"
